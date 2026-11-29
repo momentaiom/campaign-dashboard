@@ -4,7 +4,7 @@
   "start_date": "2026-11-29",
   "planned_total": 9987,
   "timezone_offset": "+04:00",
-  "status": "running",
+  "status": "done",
   "source": "tanweel-sender",
   "category": "tanweel-20261129-1511-d977",
   "batches": [
@@ -216,7 +216,7 @@
       "n": 35,
       "at": "2026-11-29T20:51",
       "count": 300,
-      "status": "planned"
+      "status": "sent"
     }
   ]
 }
