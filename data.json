@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-07T00:18:32+00:00",
+ "updated_at": "2026-12-07T08:39:12+00:00",
  "category": "tanweel-20261129-1511-d977",
  "totals": {
   "requests": 9987,
   "processed": 9436,
   "delivered": 9007,
   "deferred": 372,
-  "opens": 2366,
+  "opens": 2367,
   "unique_opens": 2285,
   "clicks": 115,
   "unique_clicks": 37,
@@ -159,7 +159,7 @@
    "processed": 0,
    "delivered": 0,
    "deferred": 0,
-   "opens": 0,
+   "opens": 1,
    "unique_opens": 0,
    "clicks": 0,
    "unique_clicks": 0,
