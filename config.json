@@ -4,7 +4,7 @@
   "start_date": "2026-12-14",
   "planned_total": 9992,
   "timezone_offset": "+04:00",
-  "status": "running",
+  "status": "done",
   "source": "tanweel-sender",
   "category": "tanweel-20261214-1515-7cb4",
   "batches": [
@@ -76,57 +76,57 @@
     },
     {
       "n": 12,
-      "at": "2026-12-15T15:15",
+      "at": "2026-12-14T17:05",
       "count": 49,
-      "status": "planned"
+      "status": "sent"
     },
     {
       "n": 13,
-      "at": "2026-12-15T15:25",
+      "at": "2026-12-14T17:05",
       "count": 49,
-      "status": "planned"
+      "status": "sent"
     },
     {
       "n": 14,
-      "at": "2026-12-15T15:35",
+      "at": "2026-12-14T17:05",
       "count": 49,
-      "status": "planned"
+      "status": "sent"
     },
     {
       "n": 15,
-      "at": "2026-12-15T15:45",
+      "at": "2026-12-14T17:05",
       "count": 49,
-      "status": "planned"
+      "status": "sent"
     },
     {
       "n": 16,
-      "at": "2026-12-15T15:55",
+      "at": "2026-12-14T17:05",
       "count": 49,
-      "status": "planned"
+      "status": "sent"
     },
     {
       "n": 17,
-      "at": "2026-12-15T16:05",
+      "at": "2026-12-14T17:05",
       "count": 49,
-      "status": "planned"
+      "status": "sent"
     },
     {
       "n": 18,
-      "at": "2026-12-15T16:15",
+      "at": "2026-12-14T17:05",
       "count": 49,
-      "status": "planned"
+      "status": "sent"
     },
     {
       "n": 19,
-      "at": "2026-12-15T16:25",
+      "at": "2026-12-14T17:05",
       "count": 49,
-      "status": "planned"
+      "status": "sent"
     },
     {
       "n": 20,
-      "at": "2026-12-15T16:35",
+      "at": "2026-12-14T17:05",
       "count": 49,
-      "status": "planned"
+      "status": "sent"
     }
   ]
 }
