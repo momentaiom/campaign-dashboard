@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-18T07:18:39+00:00",
+ "updated_at": "2026-12-18T14:07:15+00:00",
  "category": "tanweel-20261214-1515-7cb4",
  "totals": {
   "requests": 9992,
   "processed": 9371,
   "delivered": 8889,
   "deferred": 145,
-  "opens": 1839,
-  "unique_opens": 1787,
+  "opens": 1840,
+  "unique_opens": 1788,
   "clicks": 54,
   "unique_clicks": 17,
   "bounces": 9,
@@ -102,8 +102,8 @@
    "processed": 0,
    "delivered": 0,
    "deferred": 0,
-   "opens": 0,
-   "unique_opens": 0,
+   "opens": 1,
+   "unique_opens": 1,
    "clicks": 0,
    "unique_clicks": 0,
    "bounces": 0,
@@ -311,6 +311,15 @@
    "requests": 9992,
    "delivered": 8889,
    "unique_opens": 1787,
+   "unique_clicks": 17,
+   "bounces": 9,
+   "spam_reports": 0
+  },
+  {
+   "t": "2026-12-18T14:07:15+00:00",
+   "requests": 9992,
+   "delivered": 8889,
+   "unique_opens": 1788,
    "unique_clicks": 17,
    "bounces": 9,
    "spam_reports": 0
