@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-20T22:11:49+00:00",
+ "updated_at": "2026-12-21T01:19:42+00:00",
  "category": "tanweel-20261220-1809-2b15",
  "totals": {
   "requests": 9992,
   "processed": 9358,
   "delivered": 8873,
   "deferred": 7580,
-  "opens": 1777,
-  "unique_opens": 1754,
+  "opens": 1788,
+  "unique_opens": 1764,
   "clicks": 33,
   "unique_clicks": 9,
   "bounces": 5,
-  "blocks": 452,
-  "spam_reports": 0,
+  "blocks": 454,
+  "spam_reports": 1,
   "unsubscribes": 0,
   "invalid_emails": 110,
   "bounce_drops": 514,
@@ -26,18 +26,37 @@
    "processed": 9358,
    "delivered": 8873,
    "deferred": 7580,
-   "opens": 1777,
-   "unique_opens": 1754,
+   "opens": 1788,
+   "unique_opens": 1764,
    "clicks": 33,
    "unique_clicks": 9,
    "bounces": 5,
-   "blocks": 452,
-   "spam_reports": 0,
+   "blocks": 454,
+   "spam_reports": 1,
    "unsubscribes": 0,
    "invalid_emails": 110,
    "bounce_drops": 514,
    "spam_report_drops": 3,
    "unsubscribe_drops": 7
+  },
+  {
+   "date": "2026-12-21",
+   "requests": 0,
+   "processed": 0,
+   "delivered": 0,
+   "deferred": 0,
+   "opens": 0,
+   "unique_opens": 0,
+   "clicks": 0,
+   "unique_clicks": 0,
+   "bounces": 0,
+   "blocks": 0,
+   "spam_reports": 0,
+   "unsubscribes": 0,
+   "invalid_emails": 0,
+   "bounce_drops": 0,
+   "spam_report_drops": 0,
+   "unsubscribe_drops": 0
   }
  ],
  "snapshots": [
@@ -166,6 +185,15 @@
    "unique_clicks": 9,
    "bounces": 5,
    "spam_reports": 0
+  },
+  {
+   "t": "2026-12-21T01:19:42+00:00",
+   "requests": 9992,
+   "delivered": 8873,
+   "unique_opens": 1764,
+   "unique_clicks": 9,
+   "bounces": 5,
+   "spam_reports": 1
   }
  ]
 }
